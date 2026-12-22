@@ -3,7 +3,7 @@
 </script>
 
 <footer>
-  <div class="credit">Built by <a href="https://catalystforge.com/" target="_blank" rel="noopener noreferrer">Catalyst Forge</a><span aria-hidden="true">·</span><a href="https://catalystforge.com/tools/" target="_blank" rel="noopener noreferrer">More tools ↗</a></div>
+  <div class="credit">Built by <a href="https://catalystforge.com/tools/" target="_blank" rel="noopener noreferrer">Catalyst Forge</a><span aria-hidden="true">·</span><a href="https://catalystforge.com/tools/" target="_blank" rel="noopener noreferrer">More tools ↗</a></div>
   <nav aria-label="Product information"><a href="/privacy">Privacy &amp; storage</a><span class="facts-name">xFacts</span><a href={appFactsUrl} target="_blank" rel="noopener noreferrer">AppFacts ↗</a><a href="/facts/features">FeatureFacts</a></nav>
 </footer>
 

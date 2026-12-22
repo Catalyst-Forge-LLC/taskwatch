@@ -444,5 +444,25 @@
     .delete-confirm { width: 100%; }
     .error { align-items: flex-start; flex-direction: column; }
   }
+  /* Phones: the watch shrinks with the screen, so the task name and the buttons stay in view. */
+  @media (max-width: 600px) {
+    header { min-height: 56px; }
+    .brand { font-size: 25px; }
+    .timer-card { gap: 8px 0; }
+    .dial { width: clamp(150px, min(80vw, 100svh - 372px), 360px); margin-top: 2px; }
+    .timer-top { min-height: 30px; }
+    .status { font-size: 18px; }
+    .label-form > label { font-size: 18px; }
+    .label-row { border-bottom-width: 5px; }
+    .label-row input { padding: 0 0 6px; font-size: 32px; }
+    #name-hint { margin-top: 6px; font-size: 17px; }
+    .controls { gap: 10px; margin-top: 16px; }
+    .primary, .secondary { min-height: 68px; border-radius: 14px; }
+    .primary { flex-basis: 150px; box-shadow: 0 6px 0 #06190f; font-size: 29px; }
+    .primary:has(+ .secondary) { box-shadow: 0 6px 0 #96290a; }
+    .secondary { flex-basis: 110px; border-width: 4px; font-size: 22px; }
+    .timer-meta { min-height: 44px; margin-top: 14px; font-size: 17px; }
+    .history { margin-top: 24px; }
+  }
   @media (prefers-reduced-motion: reduce) { .just-saved { animation: none; } }
 </style>
