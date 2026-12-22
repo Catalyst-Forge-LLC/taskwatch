@@ -1,7 +1,7 @@
 <svelte:head><title>Privacy · Taskwatch</title><meta name="description" content="How Taskwatch stores your tasks and protects your history."/></svelte:head>
-<script lang="ts">import Footer from '#lib/Footer.svelte';</script>
+<script lang="ts">import '#lib/app.css'; import Footer from '#lib/Footer.svelte';</script>
 <main>
-  <a href="/">← Back to Taskwatch</a>
+  <a href="/">Back to Taskwatch</a>
   <h1>Your time belongs to you.</h1>
   <p>The public Taskwatch app stores labels, timestamps, and task history in this browser on this device. Taskwatch does not upload your task content. There are no accounts, cloud sync, ads, or application analytics.</p>
   <h2>Keep a backup</h2>
@@ -16,5 +16,10 @@
   <Footer />
 </main>
 <style>
-  :global(body){margin:0;background:#f6f7f3;color:#24362c;font-family:Inter,'Segoe UI',sans-serif}main{max-width:680px;margin:0 auto;padding:48px 24px 70px}a{color:#245b44;font-size:14px}h1{font-size:36px;letter-spacing:-1px;margin:38px 0 24px}h2{font-size:19px;margin-top:30px}p{font-size:15px;line-height:1.8;color:#56634e}
+  main { max-width: 820px; margin: 0 auto; padding: 32px 24px 0; }
+  main > a:first-child { display: inline-block; padding: 8px 0; font-weight: 700; text-underline-offset: 4px; }
+  h1 { margin: 28px 0 24px; font-size: clamp(44px, 8vw, 84px); font-weight: 900; line-height: .92; letter-spacing: -.055em; text-wrap: balance; }
+
+  h2 { margin: 36px 0 8px; font-size: 30px; font-weight: 900; line-height: 1.1; letter-spacing: -.035em; }
+  p { margin: 0 0 14px; font-size: 20px; line-height: 1.55; }
 </style>

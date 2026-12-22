@@ -8,8 +8,11 @@
 </footer>
 
 <style>
-  footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:26px 0 32px;color:#52674e;font-size:12px;line-height:1.8}
-  .credit,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.credit{gap:6px}.credit>span{margin:0 4px}a{color:inherit;text-decoration:none;transition:color .18s}a:hover{color:#355c40;text-decoration:underline;text-underline-offset:3px}a:focus-visible{outline:3px solid #74a084;outline-offset:4px;border-radius:2px}.credit>a:first-of-type{font-weight:550;color:#536b4b}.facts-name{color:#576b52;border-left:1px solid #dbe2d4;padding-left:12px}
-  @media(max-width:650px){footer{justify-content:center;gap:9px;text-align:center}.credit,nav{justify-content:center}}
-  @media(prefers-reduced-motion:reduce){a{transition:none}}
+  footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 24px; margin-top: 48px; padding: 24px 0 32px; border-top: 3px solid var(--ink); font-size: 17px; font-weight: 600; }
+  .credit, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 18px; }
+  .credit { gap: 4px 8px; }
+  .credit > span { display: none; }
+  a { padding: 8px 0; text-underline-offset: 4px; }
+  a:hover { text-decoration-thickness: 3px; }
+  .facts-name { font-weight: 800; }
 </style>

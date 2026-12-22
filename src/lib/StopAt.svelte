@@ -54,13 +54,19 @@
   </form>
 </dialog>
 <style>
-  .trigger{appearance:none;border:0;color:#426348;background:transparent;padding:9px 4px;text-decoration:underline;text-underline-offset:3px;font-size:12px;white-space:nowrap}
-  dialog{width:min(420px,calc(100% - 32px));max-height:90dvh;overflow:auto;padding:0;border:1px solid #cfdcca;border-radius:18px;color:#2b4634;background:white;box-shadow:0 20px 80px #19392938}
-  dialog::backdrop{background:#18352558}form{padding:24px}h2{margin:0;font-size:22px;letter-spacing:-.6px}
-  header p{margin:5px 0 20px;color:#576953;overflow-wrap:anywhere}label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
-  input{width:100%;min-width:0;border:1px solid #97ab90;border-radius:8px;padding:10px;background:white;color:inherit}
-  #finish-preview{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;padding:12px;margin:14px 0 7px;background:#eff5e9;border-radius:8px;font-size:13px}
-  #finish-preview strong{font-variant-numeric:tabular-nums;font-size:18px}.invalid,#finish-preview.invalid{color:#873f2a;background:#fff2ed}
-  small{display:block;line-height:1.5;color:#536550}.actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin-top:20px}
-  .actions button{min-height:44px;border:1px solid #ccd8c5;border-radius:9px;padding:8px 14px;background:white;color:inherit}.actions .save{background:#245b42;color:white;border-color:#245b42}
+  .trigger { min-height: 44px; padding: 0; border: 0; background: transparent; font-size: 18px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+  dialog { width: min(480px, calc(100% - 32px)); max-height: 90dvh; overflow: auto; padding: 0; border: 0; border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 30px 80px rgba(10, 33, 23, .5); }
+  dialog::backdrop { background: rgba(10, 33, 23, .65); }
+  form { padding: 28px; }
+  h2 { margin: 0; font-size: 32px; font-weight: 900; line-height: 1.05; letter-spacing: -.04em; }
+  header p { margin: 8px 0 22px; font-size: 19px; font-weight: 600; overflow-wrap: anywhere; }
+  label { display: block; margin-bottom: 6px; font-weight: 700; }
+  input { width: 100%; min-width: 0; padding: 12px; border: 3px solid var(--ink); border-radius: 10px; background: #fff; font-size: 18px; font-weight: 600; }
+  #finish-preview { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 16px 0 10px; padding: 14px 16px; border-radius: 10px; background: var(--lime); font-weight: 600; }
+  #finish-preview strong { font-size: 26px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .invalid, #finish-preview.invalid { background: #ffe6dc; color: #8d2406; }
+  small { display: block; font-size: 16px; }
+  .actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .actions button { min-height: 52px; padding: 0 20px; border: 3px solid var(--ink); border-radius: 10px; background: transparent; font-size: 18px; font-weight: 800; }
+  .actions .save { background: var(--ink); color: #fff; }
 </style>

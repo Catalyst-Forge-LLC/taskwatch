@@ -1,0 +1,11 @@
+/* Shared by every Taskwatch page: lime green, deep green ink, one orange hand. */
+@font-face { font-family: 'Red Hat Display'; src: url('/fonts/red-hat-display.woff2') format('woff2'); font-weight: 300 900; font-display: swap; }
+:root { --lime: #b9f06b; --pale: #f4fde4; --ink: #143c2b; --deep: #0a2117; --go: #e2461b; --line: #143c2b; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--lime); color: var(--ink); font-family: 'Red Hat Display', 'Avenir Next', 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+:is(button, a, summary, input[type='datetime-local']):focus-visible { outline: 4px solid var(--ink); outline-offset: 4px; }
+a { color: inherit; }

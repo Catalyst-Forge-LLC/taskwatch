@@ -1,10 +1,11 @@
 <script lang="ts">
+  import '#lib/app.css';
   import Footer from '#lib/Footer.svelte';
   import { featureFacts } from '#lib/facts.ts';
 </script>
 <svelte:head><title>FeatureFacts · Taskwatch</title><meta name="description" content="Taskwatch's declared capabilities and verification limits."/></svelte:head>
 <main>
-  <a class="back" href="/">← Taskwatch</a>
+  <a class="back" href="/">Back to Taskwatch</a>
   <p class="eyebrow">xFacts label · FeatureFacts</p>
   <h1>Taskwatch</h1>
   <p class="intro">What can this product do?</p>
@@ -18,5 +19,20 @@
   <Footer />
 </main>
 <style>
-  :global(body){margin:0;background:#f5f6f2;color:#243c30;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}main{max-width:760px;padding:40px 24px;margin:auto}a{color:#466a46;text-underline-offset:3px}.back{font-size:13px}.eyebrow{margin-top:42px;font-size:11px;color:#7b8d70}h1{font-size:40px;letter-spacing:-1.4px;margin:10px 0}.intro{color:#6e8064;margin-bottom:28px}.label{border:1px solid #d6e1cc;border-radius:18px;background:#fff;overflow:hidden}.label-title{padding:20px;font-weight:650;border-bottom:3px solid #365a3e;display:flex;justify-content:space-between;gap:12px}.label-title span{font-size:11px;font-weight:400;color:#576951}section{padding:18px 20px;border-bottom:1px solid #e8eee1}section:last-child{border:0}h2{font-size:15px;margin:0 0 7px;font-weight:550}section p{font-size:12px;color:#617456;margin:0 0 7px}section>span{font-size:12px;color:#53694e}.limits,.sources{font-size:12px;line-height:1.8;color:#54694f}.limits{margin-top:24px}.sources{font-size:11px}a:focus-visible{outline:3px solid #74a084;outline-offset:4px}
+  main { max-width: 820px; margin: 0 auto; padding: 32px 24px 0; }
+  main > a:first-child { display: inline-block; padding: 8px 0; font-weight: 700; text-underline-offset: 4px; }
+  h1 { margin: 28px 0 24px; font-size: clamp(44px, 8vw, 84px); font-weight: 900; line-height: .92; letter-spacing: -.055em; text-wrap: balance; }
+
+  .eyebrow { margin: 24px 0 0; font-size: 18px; font-weight: 700; }
+  h1 { margin-top: 4px; margin-bottom: 8px; }
+  .intro { margin: 0 0 26px; font-size: 22px; }
+  .label { border: 5px solid #111; background: #fff; color: #111; }
+  .label-title { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; padding: 16px 22px; border-bottom: 14px solid #111; font-size: 30px; font-weight: 900; letter-spacing: -.035em; }
+  .label-title span { font-size: 17px; font-weight: 600; letter-spacing: 0; }
+  section { padding: 16px 22px; border-bottom: 2px solid #111; }
+  section:last-child { border: 0; }
+  h2 { margin: 0 0 4px; font-size: 22px; font-weight: 800; line-height: 1.2; }
+  section p { margin: 0 0 4px; }
+  section > span { font-size: 16px; }
+  .limits { margin-top: 24px; }
 </style>
